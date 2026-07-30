@@ -1,0 +1,13 @@
+{
+  "name": "roll-a-ball-web",
+  "version": "1.0.0",
+  "description": "Unity WebGL Roll a Ball game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "decompress": "node decompress.js"
+  },
+  "keywords": ["unity", "webgl", "game"],
+  "author": "",
+  "license": "ISC"
+}
